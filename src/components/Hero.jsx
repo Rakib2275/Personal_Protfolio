@@ -23,9 +23,8 @@ const Hero = () => {
           </h2>
 
           <p className="text-gray-400 leading-7 mb-8">
-            I build modern, responsive and user-friendly web applications using
-            React, Node.js, Express and MongoDB. I love creating beautiful UI
-            and solving real-world problems.
+            I'm a passionate Full Stack Developer who enjoys building modern, responsive, and user-friendly web applications. I work with both front-end and back-end technologies to create complete, scalable solutions. My experience includes React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Tailwind CSS. I enjoy solving real-world problems, writing clean and maintainable code, and continuously learning new technologies to improve my skills. My goal is to build high-quality applications that deliver great user experiences and efficient performance.
+
           </p>
 
           <div className="flex flex-wrap gap-4">

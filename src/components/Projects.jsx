@@ -1,17 +1,18 @@
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import project1 from "../assets/project1.png"
 
 const projects = [
   {
-    title: "Travel Agency Website",
-    image: "https://picsum.photos/500/300?random=1",
+    title: "Job Protal App",
+    image: project1,
     description:
-      "A responsive travel booking website built with React and Tailwind CSS.",
+      "A responsive job protal website built with React and Tailwind CSS.",
     tech: "React • Tailwind CSS • Node.js",
-    github: "#",
+    github: "https://github.com/Rakib2275/Job-Protal-App.git",
     live: "#",
   },
   {
-    title: "Student Management System",
+    title: "Demo Project",
     image: "https://picsum.photos/500/300?random=2",
     description:
       "Student management system with authentication and CRUD functionality.",
@@ -20,7 +21,7 @@ const projects = [
     live: "#",
   },
   {
-    title: "Portfolio Website",
+    title: "Demo Project",
     image: "https://picsum.photos/500/300?random=3",
     description:
       "Modern personal portfolio website with responsive design.",
